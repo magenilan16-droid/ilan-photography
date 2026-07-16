@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ilan Magen — Media Kit | Hospitality & Aerial Photography</title>
+  <meta name="description" content="Media kit: cinematic hospitality, lifestyle and aerial photography for hotels, resorts and apartments. Curated packages in exchange for a stay." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ilan Magen — Media Kit" />
+  <meta property="og:description" content="Cinematic hospitality & aerial photography for hotels and resorts. What I create, how it works, and my work." />
+  <meta property="og:image" content="https://magentravels.agency/images/hero.jpg" />
+  <meta property="og:url" content="https://magentravels.agency/kit.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230a0a0c'/><text x='16' y='23' font-family='Georgia,serif' font-size='20' fill='%23c9a96a' text-anchor='middle'>M</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg:        #0a0a0c;
+      --bg-soft:   #121215;
+      --text:      #f4f1ea;
+      --text-dim:  #a7a39b;
+      --accent:    #c9a96a;
+      --line:      rgba(255,255,255,.10);
+      --maxw:      1120px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, sans-serif;
+      font-weight: 300;
+      line-height: 1.75;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, h4 { font-family: 'Cormorant Garamond', serif; font-weight: 500; line-height: 1.12; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 28px; }
+    .accent { color: var(--accent); }
+    .eyebrow {
+      font-size: .74rem; letter-spacing: .28em; text-transform: uppercase;
+      color: var(--accent); font-weight: 500; font-family: 'Inter', sans-serif;
+    }
+
+    /* ===== HERO ===== */
+    .hero { position: relative; min-height: 78vh; display: flex; align-items: flex-end; overflow: hidden; }
+    .hero-bg { position: absolute; inset: 0; z-index: -2; }
+    .hero-bg img { transform: scale(1.08); }
+    .hero::after {
+      content: ''; position: absolute; inset: 0; z-index: -1;
+      background: linear-gradient(180deg, rgba(10,10,12,.45) 0%, rgba(10,10,12,.30) 45%, rgba(10,10,12,.96) 100%);
+    }
+    .hero .wrap { padding-bottom: 64px; padding-top: 120px; width: 100%; }
+    .brandmark {
+      font-family: 'Cormorant Garamond', serif; font-size: 1.35rem;
+      letter-spacing: .16em; text-transform: uppercase; margin-bottom: 30px;
+    }
+    .brandmark span { color: var(--accent); }
+    .hero h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); margin: 14px 0 10px; }
+    .hero h1 em { color: var(--accent); font-style: italic; }
+    .hero .sub { font-size: clamp(1rem, 2vw, 1.3rem); color: var(--text-dim); max-width: 640px; }
+    .kit-badge {
+      display: inline-block; margin-top: 26px; padding: 9px 20px;
+      border: 1px solid var(--line); border-radius: 40px;
+      font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--text-dim);
+    }
+
+    /* ===== SECTION SHELL ===== */
+    section { padding: 92px 0; border-top: 1px solid var(--line); }
+    section:first-of-type { border-top: 0; }
+    .sec-head { max-width: 720px; margin-bottom: 52px; }
+    .sec-head h2 { font-size: clamp(2rem, 4vw, 3rem); margin: 16px 0 18px; }
+    .sec-head p { color: var(--text-dim); font-size: 1.05rem; }
+
+    /* ===== ABOUT / STATS ===== */
+    .about-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center; }
+    .about-photo { aspect-ratio: 4/5; overflow: hidden; border: 1px solid var(--line); }
+    .about-copy p { color: var(--text-dim); margin-bottom: 18px; font-size: 1.05rem; }
+    .about-copy p strong { color: var(--text); font-weight: 500; }
+    .stats { display: flex; gap: 40px; margin-top: 34px; flex-wrap: wrap; }
+    .stat .n { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; color: var(--accent); line-height: 1; }
+    .stat .l { font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; color: var(--text-dim); margin-top: 8px; }
+
+    /* ===== OFFER CARDS ===== */
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .card {
+      background: var(--bg-soft); border: 1px solid var(--line);
+      padding: 38px 34px; transition: border-color .35s, transform .35s;
+    }
+    .card:hover { border-color: var(--accent); transform: translateY(-4px); }
+    .card .ic { color: var(--accent); margin-bottom: 20px; }
+    .card .ic svg { width: 34px; height: 34px; display: block; }
+    .card h3 { font-size: 1.7rem; margin-bottom: 10px; }
+    .card p { color: var(--text-dim); font-size: .98rem; }
+
+    /* ===== GALLERY ===== */
+    .grid-gallery { columns: 3; column-gap: 14px; }
+    .grid-gallery .tile { break-inside: avoid; margin-bottom: 14px; overflow: hidden; border: 1px solid var(--line); }
+    .grid-gallery .tile img { transition: transform .8s ease; }
+    .grid-gallery .tile:hover img { transform: scale(1.05); }
+
+    /* ===== PROCESS / DELIVERABLES ===== */
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+    .steps { list-style: none; }
+    .steps li { display: flex; gap: 20px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+    .steps li:last-child { border-bottom: 0; }
+    .steps .num {
+      flex: 0 0 auto; width: 42px; height: 42px; border: 1px solid var(--accent); color: var(--accent);
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-family: 'Cormorant Garamond', serif; font-size: 1.3rem;
+    }
+    .steps h4 { font-size: 1.35rem; margin-bottom: 4px; }
+    .steps p { color: var(--text-dim); font-size: .96rem; }
+    .deliver {
+      background: var(--bg-soft); border: 1px solid var(--line); padding: 40px 36px; align-self: start;
+    }
+    .deliver h3 { font-size: 1.9rem; margin-bottom: 24px; }
+    .deliver ul { list-style: none; }
+    .deliver li { position: relative; padding: 12px 0 12px 30px; color: var(--text-dim); border-bottom: 1px solid var(--line); }
+    .deliver li:last-child { border-bottom: 0; }
+    .deliver li::before { content: '✦'; position: absolute; left: 0; color: var(--accent); }
+    .deliver li strong { color: var(--text); font-weight: 500; }
+
+    /* ===== EXCHANGE HIGHLIGHT ===== */
+    .exchange { text-align: center; }
+    .exchange .wrap { max-width: 820px; }
+    .exchange h2 { font-size: clamp(2rem, 4.4vw, 3.2rem); margin-bottom: 22px; }
+    .exchange h2 em { color: var(--accent); font-style: italic; }
+    .exchange p { color: var(--text-dim); font-size: 1.1rem; }
+
+    /* ===== CONTACT ===== */
+    .contact { text-align: center; }
+    .contact h2 { font-size: clamp(2.2rem, 5vw, 3.4rem); margin-bottom: 18px; }
+    .contact .lead { color: var(--text-dim); max-width: 560px; margin: 0 auto 40px; font-size: 1.08rem; }
+    .contact-rows { display: inline-flex; flex-direction: column; gap: 4px; margin-bottom: 40px; }
+    .contact-rows a, .contact-rows span {
+      display: inline-flex; align-items: center; gap: 12px; justify-content: center;
+      padding: 12px 0; font-size: 1.1rem; letter-spacing: .02em;
+      color: var(--text); transition: color .3s;
+    }
+    .contact-rows a:hover { color: var(--accent); }
+    .contact-rows .k { color: var(--text-dim); font-size: .74rem; letter-spacing: .18em; text-transform: uppercase; min-width: 108px; text-align: right; }
+    .btn {
+      display: inline-block; background: var(--accent); color: #0a0a0c; font-weight: 500;
+      padding: 16px 44px; letter-spacing: .1em; text-transform: uppercase; font-size: .82rem;
+      transition: opacity .3s, transform .3s;
+    }
+    .btn:hover { opacity: .9; transform: translateY(-2px); }
+
+    footer { padding: 40px 0; border-top: 1px solid var(--line); text-align: center; color: var(--text-dim); font-size: .82rem; }
+    footer span.accent { font-family: 'Cormorant Garamond', serif; letter-spacing: .14em; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 860px) {
+      .about-grid, .two-col { grid-template-columns: 1fr; gap: 40px; }
+      .cards { grid-template-columns: 1fr; }
+      .grid-gallery { columns: 2; }
+      .about-photo { max-width: 420px; }
+    }
+    @media (max-width: 520px) {
+      .grid-gallery { columns: 1; }
+      section { padding: 66px 0; }
+      .stats { gap: 26px; }
+    }
+
+    /* ===== PRINT (save as PDF) ===== */
+    @media print {
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      .hero { min-height: 60vh; }
+      section { padding: 40px 0; page-break-inside: avoid; }
+      .card:hover, .grid-gallery .tile:hover img { transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="hero-bg"><img src="images/hero.jpg" alt="Aerial coastal photography" /></div>
+    <div class="wrap">
+      <div class="brandmark">MAGEN<span>.</span>TRAVELS</div>
+      <div class="eyebrow">Media Kit · 2026</div>
+      <h1>Hospitality &amp; <em>Aerial</em><br />Photography</h1>
+      <p class="sub">Cinematic images that make hotels, resorts and apartments impossible to scroll past — from the room to the rooftop to the sky.</p>
+      <div class="kit-badge">For hotels · resorts · boutique stays · apartments</div>
+    </div>
+  </header>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-photo"><img src="images/about.jpg" alt="Ilan Magen" /></div>
+      <div class="about-copy">
+        <div class="eyebrow">Behind the lens</div>
+        <h2 style="font-size:2.4rem;margin:14px 0 20px;">Ilan Magen</h2>
+        <p>I'm a professional <strong>travel and aerial photographer</strong>. For over five years I've been photographing landscapes, coastlines and destinations across the world — always chasing the light that makes a place feel alive.</p>
+        <p>I bring that same eye to hospitality: warm, editorial images that tell the story of a property and make travellers want to book it. Not stiff catalogue shots — the feeling of actually being there.</p>
+        <p>Fully equipped for stills and licensed <strong>drone / aerial</strong> work, with professional editing included on every frame.</p>
+        <div class="stats">
+          <div class="stat"><div class="n">5+</div><div class="l">Years shooting</div></div>
+          <div class="stat"><div class="n">7+</div><div class="l">Countries</div></div>
+          <div class="stat"><div class="n">30+</div><div class="l">Projects</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHAT I CREATE ===== -->
+  <section id="offer">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">The package</div>
+        <h2>What I create for your property</h2>
+        <p>A complete, ready-to-publish visual set you can use everywhere — your website, Booking.com, Airbnb, Instagram and print.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3.2"/><path d="M7 5l1.5-2h7L17 5"/></svg></div>
+          <h3>Rooms &amp; Interiors</h3>
+          <p>Bright, true-to-life photographs of rooms, suites, lobbies and common spaces — styled to feel spacious, clean and inviting.</p>
+        </div>
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/><circle cx="12" cy="12" r="3.4"/></svg></div>
+          <h3>Lifestyle &amp; Detail</h3>
+          <p>The pool at golden hour, breakfast on the terrace, the small design details — the atmosphere that turns a listing into a destination.</p>
+        </div>
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2l3 6 6 .9-4.5 4.3 1.1 6.3L12 17l-5.7 2.5 1.1-6.3L3 8.9 9 8z"/></svg></div>
+          <h3>Aerial &amp; Drone</h3>
+          <p>Sweeping shots that reveal your location — the beachfront, the pool from above, the setting no ground camera can capture.</p>
+        </div>
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 20l6-6M14 6l4 4M13 3l8 8-9 9H4v-8z"/></svg></div>
+          <h3>Professional Editing</h3>
+          <p>Every image hand-edited for colour, light and mood — a consistent, polished look across your whole gallery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK / GALLERY ===== -->
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Selected work</div>
+        <h2>The eye I'll bring to your property</h2>
+        <p>A selection of my travel, coastal and aerial photography — the quality, colour and feeling you can expect across your shoot.</p>
+      </div>
+      <div class="grid-gallery">
+        <div class="tile"><img src="images/g1.jpg" alt="" loading="lazy" /></div>
+        <div class="tile"><img src="images/n1.jpg" alt="" loading="lazy" /></div>
+        <div class="tile"><img src="images/g4.jpg" alt="" loading="lazy" /></div>
+        <div class="tile"><img src="images/g7.jpg" alt="" loading="lazy" /></div>
+        <div class="tile"><img src="images/n3.jpg" alt="" loading="lazy" /></div>
+        <div class="tile"><img src="images/g2.jpg" alt="" loading="lazy" /></div>
+        <div class="tile"><img src="images/g9.jpg" alt="" loading="lazy" /></div>
+        <div class="tile"><img src="images/n5.jpg" alt="" loading="lazy" /></div>
+        <div class="tile"><img src="images/g5.jpg" alt="" loading="lazy" /></div>
+        <div class="tile"><img src="images/g11.jpg" alt="" loading="lazy" /></div>
+        <div class="tile"><img src="images/n2.jpg" alt="" loading="lazy" /></div>
+        <div class="tile"><img src="images/g8.jpg" alt="" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS + DELIVERABLES ===== -->
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">How it works</div>
+        <h2>Simple, from first message to final gallery</h2>
+      </div>
+      <div class="two-col">
+        <ol class="steps">
+          <li><div class="num">1</div><div><h4>We connect</h4><p>You reply, we agree on dates and the spaces you'd most like to feature.</p></div></li>
+          <li><div class="num">2</div><div><h4>The shoot</h4><p>I photograph your property — interiors, lifestyle and aerial — during my stay, working around your guests.</p></div></li>
+          <li><div class="num">3</div><div><h4>Editing</h4><p>I hand-select and professionally edit the strongest images into a cohesive set.</p></div></li>
+          <li><div class="num">4</div><div><h4>Delivery</h4><p>You receive a private gallery of high-resolution, ready-to-publish photos — yours to keep.</p></div></li>
+        </ol>
+        <div class="deliver">
+          <h3>What you receive</h3>
+          <ul>
+            <li><strong>25–40 professionally edited</strong> high-resolution images</li>
+            <li><strong>Aerial &amp; drone</strong> coverage of your location</li>
+            <li>A mix of <strong>rooms, lifestyle &amp; detail</strong> shots</li>
+            <li>Delivered within <strong>2 weeks</strong> of the shoot</li>
+            <li><strong>Full usage rights</strong> — website, Booking.com, social, print</li>
+            <li>Formats optimised for <strong>web &amp; social</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXCHANGE ===== -->
+  <section class="exchange">
+    <div class="wrap">
+      <div class="eyebrow">The collaboration</div>
+      <h2>A full photo package <em>in exchange for a stay</em></h2>
+      <p>I'm building my hospitality portfolio alongside my travels, so I offer this as a simple, fair trade: a complimentary stay at your property (a night or a few), and in return you receive a complete set of professional images — no fee. A win for both of us: you get visuals that lift your bookings, I get to photograph a beautiful place.</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact">
+    <div class="wrap">
+      <div class="eyebrow">Let's create something</div>
+      <h2>Get in touch</h2>
+      <p class="lead">I'd love to help your property shine online. Reach out and we'll find dates that work.</p>
+      <div class="contact-rows">
+        <a href="https://magentravels.agency"><span class="k">Portfolio</span> magentravels.agency</a>
+        <a href="https://instagram.com/magen_travels"><span class="k">Instagram</span> @magen_travels</a>
+        <a href="mailto:magenilan16@gmail.com"><span class="k">Email</span> magenilan16@gmail.com</a>
+        <a href="tel:+972586211141"><span class="k">Phone</span> +972 58-621-1141</a>
+      </div>
+      <br />
+      <a class="btn" href="https://magentravels.agency">View Full Portfolio</a>
+    </div>
+  </section>
+
+  <footer>
+    <span class="accent">MAGEN.TRAVELS</span> · Ilan Magen · Hospitality &amp; Aerial Photography
+  </footer>
+
+</body>
+</html>
