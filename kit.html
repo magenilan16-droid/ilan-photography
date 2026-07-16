@@ -158,6 +158,15 @@
     footer { padding: 40px 0; border-top: 1px solid var(--line); text-align: center; color: var(--text-dim); font-size: .82rem; }
     footer span.accent { font-family: 'Cormorant Garamond', serif; letter-spacing: .14em; }
 
+    /* download button — outline style, hidden inside the printed PDF */
+    .btn-ghost {
+      display: inline-block; background: transparent; color: var(--text); font-weight: 500;
+      padding: 15px 40px; letter-spacing: .1em; text-transform: uppercase; font-size: .82rem;
+      border: 1px solid var(--accent); margin-left: 14px; transition: background .3s, color .3s;
+    }
+    .btn-ghost:hover { background: var(--accent); color: #0a0a0c; }
+    @media (max-width: 520px) { .btn-ghost { margin-left: 0; margin-top: 14px; } }
+
     /* ===== RESPONSIVE ===== */
     @media (max-width: 860px) {
       .about-grid, .two-col { grid-template-columns: 1fr; gap: 40px; }
@@ -177,6 +186,7 @@
       .hero { min-height: 60vh; }
       section { padding: 40px 0; page-break-inside: avoid; }
       .card:hover, .grid-gallery .tile:hover img { transform: none; }
+      .no-print { display: none !important; }
     }
   </style>
 </head>
@@ -323,6 +333,7 @@
       </div>
       <br />
       <a class="btn" href="https://magentravels.agency">View Full Portfolio</a>
+      <a class="btn-ghost no-print" href="media-kit.pdf" download>Download Media Kit (PDF)</a>
     </div>
   </section>
 
