@@ -6,3 +6,10 @@
 
 # Thumbnails used only for previewing
 /thumbs/
+
+# Raw original videos (kept locally); publish only the web-optimized versions
+/*.mp4
+!/hero-loop.mp4
+!/showreel.mp4
+/*.mov
+/*.MOV

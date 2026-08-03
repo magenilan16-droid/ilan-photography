@@ -300,6 +300,17 @@
 </head>
 <body>
 
+  <style>
+    .hero-bg video.hero-video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    .hero .hero-content { position:relative; z-index:2; }
+    .hero .scroll-hint { position:relative; z-index:2; }
+    @media (prefers-reduced-motion: reduce){ .hero-bg video.hero-video { display:none; } }
+    .showreel { padding:110px 0; background:var(--bg-soft); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .showreel .section-head { text-align:center; max-width:720px; margin:0 auto 46px; }
+    .showreel-frame { position:relative; max-width:1000px; margin:0 auto; border:1px solid var(--line); overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,.5); aspect-ratio:16/9; background:#000; }
+    .showreel-frame video { width:100%; height:100%; object-fit:cover; display:block; }
+  </style>
+
   <!-- ============ NAV ============ -->
   <nav id="nav">
     <a href="#top" class="logo">MAGEN<span>.</span>TRAVELS</a>
@@ -307,6 +318,7 @@
       <ul id="navMenu">
         <li><a href="#about" data-he="אודות">About</a></li>
         <li><a href="#work" data-he="עבודות">Work</a></li>
+        <li><a href="#showreel" data-he="ריל">Showreel</a></li>
         <li><a href="#services" data-he="שירותים">Services</a></li>
         <li><a href="kit.html" data-he="מדיה קיט">Media Kit</a></li>
         <li><a href="#contact" data-he="צור קשר">Contact</a></li>
@@ -320,6 +332,9 @@
   <header class="hero" id="top">
     <div class="hero-bg">
       <img src="images/hero.jpg" alt="Dramatic ocean sunset" />
+      <video class="hero-video" autoplay muted loop playsinline poster="images/hero.jpg">
+        <source src="hero-loop.mp4" type="video/mp4" />
+      </video>
     </div>
     <div class="wrap hero-content">
       <p class="eyebrow" data-he="צילום אווירי · אירוח · יעדים">Aerial · Hospitality · Destinations</p>
@@ -332,6 +347,22 @@
     </div>
     <div class="scroll-hint"><span data-he="גלול">Scroll</span><span class="line"></span></div>
   </header>
+
+  <!-- ============ SHOWREEL ============ -->
+  <section class="showreel" id="showreel">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-he="הריל">Showreel</span>
+        <h2 data-he="תנועה, אור, יעד.">Motion, light, destination.</h2>
+        <p data-he="הצצה קולנועית לעבודת הווידאו והרחפן שלי — בדיוק מה שאני יוצר עבור נכסים.">A cinematic look at my video and aerial work — exactly what I create for properties.</p>
+      </div>
+      <div class="showreel-frame reveal">
+        <video controls preload="metadata" playsinline poster="images/video-poster.jpg">
+          <source src="showreel.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+  </section>
 
   <!-- ============ ABOUT ============ -->
   <section class="about" id="about">
