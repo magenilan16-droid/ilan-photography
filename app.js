@@ -3,10 +3,25 @@
   const $ = (q, el = document) => el.querySelector(q);
   const $$ = (q, el = document) => [...el.querySelectorAll(q)];
 
-  // ---- films: brought when they are near, played while they are seen
+  // ---- films: opened one after another while they are still two screens away, so nothing is fetched or opened under the finger, and each already moves when it comes in
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const near = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { near.unobserve(e.target); e.target.src = e.target.dataset.src; if (!calm) seen.observe(e.target); } }, { rootMargin: "90% 0px" });
-  const seen = new IntersectionObserver((es) => { for (const e of es) e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause(); }, { threshold: 0.15 });
+  const wait = new Set();
+  let now = null;
+  const far = (v) => { const r = v.getBoundingClientRect(); return Math.abs(r.top + r.height / 2 - innerHeight / 2); };
+  const bring = () => {
+    if (now || !wait.size) return;
+    const v = (now = [...wait].reduce((a, b) => (far(b) < far(a) ? b : a)));
+    wait.delete(v);
+    const next = () => { if (now !== v) return; clearTimeout(late); now = null; bring(); };
+    const late = setTimeout(next, 1500);
+    v.addEventListener("loadeddata", next, { once: true });
+    v.addEventListener("error", next, { once: true });
+    v.preload = "auto";
+    v.src = v.dataset.src;
+    if (!calm) seen.observe(v);
+  };
+  const near = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { near.unobserve(e.target); wait.add(e.target); } bring(); }, { rootMargin: "220% 0px" });
+  const seen = new IntersectionObserver((es) => { for (const e of es) e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause(); }, { rootMargin: "8% 0px" });
   for (const v of $$("video")) { v.muted = true; near.observe(v); }
   for (const f of $$(".film")) f.addEventListener("click", () => { const v = $("video", f); v.paused ? v.play().catch(() => {}) : v.pause(); });
 
