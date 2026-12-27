@@ -3,7 +3,7 @@
   const $ = (q, el = document) => el.querySelector(q);
   const $$ = (q, el = document) => [...el.querySelectorAll(q)];
 
-  // ---- films: opened one after another while they are still two screens away, so nothing is fetched or opened under the finger, and each already moves when it comes in
+  // ---- films: opened one after another while they are still a screen and a half away, so nothing is fetched or opened under the finger, and each already moves when it comes in
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const wait = new Set();
   let now = null;
@@ -20,7 +20,7 @@
     v.src = v.dataset.src;
     if (!calm) seen.observe(v);
   };
-  const near = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { near.unobserve(e.target); wait.add(e.target); } bring(); }, { rootMargin: "220% 0px" });
+  const near = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { near.unobserve(e.target); wait.add(e.target); } bring(); }, { rootMargin: "150% 0px" });
   const seen = new IntersectionObserver((es) => { for (const e of es) e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause(); }, { rootMargin: "8% 0px" });
   for (const v of $$("video")) { v.muted = true; near.observe(v); }
   for (const f of $$(".film")) f.addEventListener("click", () => { const v = $("video", f); v.paused ? v.play().catch(() => {}) : v.pause(); });
