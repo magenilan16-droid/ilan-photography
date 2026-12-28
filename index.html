@@ -17,14 +17,34 @@
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="p-home">
 <header class="bar">
   <a class="name" href="#top">Magen Travels</a>
-  <button class="lang" lang="he">עברית</button>
+  <nav class="nav" aria-label="Site">
+    <a class="story" href="forest.html"><span lang="en" dir="ltr">The Secret Forest</span><small data-he="כל הסיפור">The whole story</small></a>
+    <a class="story" href="vijitt.html"><span lang="en" dir="ltr">The Vijitt Resort</span><small data-he="כל הסיפור">The whole story</small></a>
+    <a href="#get"><span data-he="מה אתם מקבלים">What you get</span></a>
+    <a href="#me"><span data-he="על אילן">About Ilan</span></a>
+    <button class="lang" lang="he">עברית</button>
+    <a class="go wa" href="https://wa.me/972586211141?text=Hi%20Ilan%2C%20I%20saw%20your%20work%20on%20magentravels.agency.%20Our%20place%20is%20called%20" target="_blank" rel="noopener"><span data-he="לכתוב לי בוואטסאפ">Write to me on WhatsApp</span></a>
+  </nav>
+  <button class="lang small-only" lang="he">עברית</button>
 </header>
+<nav class="menu" id="menu" aria-label="Menu" hidden>
+  <p class="menu-name" aria-hidden="true">Magen Travels</p>
+  <a class="story" href="forest.html"><span lang="en" dir="ltr">The Secret Forest</span><small data-he="כל הסיפור">The whole story</small></a>
+  <a class="story" href="vijitt.html"><span lang="en" dir="ltr">The Vijitt Resort</span><small data-he="כל הסיפור">The whole story</small></a>
+  <a href="#get"><span data-he="מה אתם מקבלים">What you get</span></a>
+  <a href="#me"><span data-he="על אילן">About Ilan</span></a>
+  <button class="lang" lang="he">עברית</button>
+</nav>
+<div class="dock">
+  <button class="menu-b" aria-expanded="false" aria-controls="menu"><span data-he="תפריט">Menu</span></button>
+  <a class="go wa" href="https://wa.me/972586211141?text=Hi%20Ilan%2C%20I%20saw%20your%20work%20on%20magentravels.agency.%20Our%20place%20is%20called%20" target="_blank" rel="noopener"><span data-he="לכתוב לי בוואטסאפ">Write to me on WhatsApp</span></a>
+</div>
 
 <main id="top">
-  <section class="open">
+  <section class="open" data-part="open">
     <div class="open-films">
       <div class="film one" style="--r:0.5625"><video data-src="film/open.mp4" poster="film/open.jpg" aria-label="Yoga in front of an arch, a bicycle on an orchard road, a kitchen, a book by the pool, a valley at sunset" width="900" height="1600" muted loop playsinline preload="none"></video></div>
       <div class="film three" style="--r:0.5625"><video data-src="film/open-a.mp4" poster="film/open-a.jpg" aria-label="The Secret Forest from the air, a beach walk, a book by the pool" width="720" height="1280" muted loop playsinline preload="none"></video></div>
@@ -34,84 +54,41 @@
     <div class="open-in">
       <h1 data-he="אני מצלם את החופשה שאנשים רוצים להזמין.">I film the stay people want to book.</h1>
       <p data-he="צילום, וידאו ורחפן למלונות ולריזורטים.">Photo, film and drone for hotels and resorts.</p>
-      <a class="go" href="https://wa.me/972586211141?text=Hi%20Ilan%2C%20I%20saw%20your%20work%20on%20magentravels.agency.%20Our%20place%20is%20called%20" target="_blank" rel="noopener"><span data-he="ספרו לי על המקום שלכם">Tell me about your place</span></a>
+      <a class="go wa" href="https://wa.me/972586211141?text=Hi%20Ilan%2C%20I%20saw%20your%20work%20on%20magentravels.agency.%20Our%20place%20is%20called%20" target="_blank" rel="noopener"><span data-he="ספרו לי על המקום שלכם">Tell me about your place</span></a>
     </div>
   </section>
 
-  <section class="place forest" id="forest">
+  <section class="place sum forest" id="forest" data-part="forest">
     <div class="title">
-      <h2 lang="en" dir="ltr">The Secret Forest</h2>
+      <h2 lang="en" dir="ltr"><a href="forest.html">The Secret Forest</a></h2>
       <p class="where" data-he="מיליו, קפריסין">Miliou, Cyprus</p>
-      <p data-he="היער מסתיר אותו היטב. אז התחלתי מהאוויר.">The forest hides it well. So I started from the air.</p>
     </div>
-    <div class="row">
-      <div class="film full" style="--r:0.5625"><video data-src="film/sf-arrive.mp4" poster="film/sf-arrive.jpg" aria-label="The drone turns over red roofs and a turquoise pool in the forest" width="900" height="1600" muted loop playsinline preload="none"></video></div>
-      <div class="stack " style="--r:0.3750"><button class="pic " style="--r:0.7500"><img src="img/poolB.jpg" alt="A round pool from straight above" width="1275" height="1700" loading="lazy"></button><button class="pic " style="--r:0.7500"><img src="img/poolC.jpg" alt="A woman lying beside a pool, from straight above" width="1275" height="1700" loading="lazy"></button></div>
-      <div class="stack " style="--r:0.3750"><button class="pic " style="--r:0.7500"><img src="img/poolA.jpg" alt="A pool ringed by straw umbrellas, from above" width="1275" height="1700" loading="lazy"></button><button class="pic " style="--r:0.7500"><img src="img/poolD.jpg" alt="Two villas with their own pools, from above" width="1275" height="1700" loading="lazy"></button></div>
-      <button class="pic wide" style="--r:0.7500"><img src="img/valley.jpg" alt="The whole estate in its valley in the evening" width="1275" height="1700" loading="lazy"></button>
-    </div>
-
-    <div class="say"><h3 data-he="ואז ירדתי למקום שבו נמצאים האורחים.">Then I came down to where the guests are.</h3><p data-he="יוגה לפני ארוחת הבוקר, השביל בפרדס, חדר שקט מלא אור.">Yoga before breakfast, the orchard road, a quiet room full of light.</p></div>
-    <div class="row">
-      <div class="film full" style="--r:0.5625"><video data-src="film/sf-morning.mp4" poster="film/sf-morning.jpg" aria-label="Yoga in front of a stone arch, a bicycle on the orchard road, a walk in the forest" width="900" height="1600" muted loop playsinline preload="none"></video></div>
-      <div class="stack " style="--r:0.7502"><button class="pic full" style="--r:1.5004"><img src="img/yoga.jpg" alt="A yoga class in front of three stone arches" width="1700" height="1133" loading="lazy"></button><button class="pic full" style="--r:1.5004"><img src="img/loungers.jpg" alt="Wooden loungers in a room of white curtains" width="1700" height="1133" loading="lazy"></button></div>
-      <button class="pic " style="--r:0.6665"><img src="img/bike.jpg" alt="A guest and a bicycle in the morning sun" width="1133" height="1700" loading="lazy"></button>
-      <button class="pic half-only" style="--r:0.6665"><img src="img/wellness.jpg" alt="The door of the wellness house behind hanging leaves" width="1133" height="1700" loading="lazy"></button>
-    </div>
-
-    <div class="say"><h3 data-he="האוכל מתחיל בחממה.">The food starts in the greenhouse.</h3><p data-he="הלכתי אחריו עד לשולחן.">I followed it all the way to the table.</p></div>
-    <div class="row">
-      <div class="stack " style="--r:0.7502"><button class="pic " style="--r:1.5004"><img src="img/green.jpg" alt="Rows of young leaves in the greenhouse" width="1700" height="1133" loading="lazy"></button><button class="pic " style="--r:1.5004"><img src="img/fruit.jpg" alt="A breakfast table covered with fruit" width="1700" height="1133" loading="lazy"></button></div>
-      <div class="film full" style="--r:0.5625"><video data-src="film/sf-table.mp4" poster="film/sf-table.jpg" aria-label="An orange is picked, a pan catches fire, strawberries, a purple shake is poured" width="900" height="1600" muted loop playsinline preload="none"></video></div>
-      <button class="pic " style="--r:0.6665"><img src="img/fish.jpg" alt="Grilled fish and white wine by candlelight" width="1133" height="1700" loading="lazy"></button>
-      <button class="pic half-only" style="--r:0.6665"><img src="img/table.jpg" alt="A set table beside the pool" width="1133" height="1700" loading="lazy"></button>
-    </div>
-
-    <div class="say"><h3 data-he="ואת זה הם זוכרים.">And this is what they remember.</h3></div>
-    <div class="row">
-      <button class="pic soon" style="--r:0.6665"><img src="img/olive.jpg" alt="A guest on the edge of the pool under an olive tree" width="1133" height="1700" loading="lazy"></button>
-      <div class="stack " style="--r:0.7502"><button class="pic full" style="--r:1.5004"><img src="img/edge.jpg" alt="A guest on the pool wall under the trees" width="1700" height="1133" loading="lazy"></button><button class="pic full" style="--r:1.5004"><img src="img/umbrellas.jpg" alt="The hidden pool and its straw umbrellas" width="1700" height="1133" loading="lazy"></button></div>
-      <div class="film full" style="--r:0.5625"><video data-src="film/sf-rest.mp4" poster="film/sf-rest.jpg" aria-label="A hammock, a book, the pool through the leaves" width="900" height="1600" muted loop playsinline preload="none"></video></div>
-      <button class="pic half-only soon" style="--r:0.6665"><img src="img/spa.jpg" alt="A guest beside the indoor pool" width="1133" height="1700" loading="lazy"></button>
-    </div>
-    <div class="row">
-      <button class="pic full" style="--r:1.5004"><img src="img/room.jpg" alt="A guest reading in a white room with a stone fireplace" width="1700" height="1133" loading="lazy"></button>
-      <button class="pic full" style="--r:1.5004"><img src="img/car.jpg" alt="An old blue car against a stone wall" width="1700" height="1133" loading="lazy"></button>
-    </div>
-    <div class="row">
-      <button class="pic full" style="--r:1.3333"><img src="img/boat.jpg" alt="A white boat over turquoise water" width="1700" height="1275" loading="lazy"></button>
-      <button class="pic " style="--r:0.7500"><img src="img/coast.jpg" alt="The bay and its boats from the air" width="1275" height="1700" loading="lazy"></button>
-      <button class="pic " style="--r:0.7500"><img src="img/sun.jpg" alt="The last sun over the estate" width="1275" height="1700" loading="lazy"></button>
-    </div>
-
-    <div class="end">
-      <div class="film full" style="--r:0.5625"><video data-src="film/sf-last.mp4" poster="film/sf-last.jpg" aria-label="The drone rises over the valley until the sun goes down" width="900" height="1600" muted loop playsinline preload="none"></video></div>
-      <div class="say"><h3 data-he="כל המקום, מהאוויר ועד השולחן.">The whole place, from the air down to the table.</h3><p data-he="תמונות לאתר, וסרטונים לאורך לאינסטגרם.">Photographs for the website, and upright films for Instagram.</p></div>
+    <a class="taste" style="--sum:1.0626" href="forest.html" aria-label="The Secret Forest, the whole story">
+      <div class="film " style="--r:0.5625"><video data-src="film/sf-arrive.mp4" poster="film/sf-arrive.jpg" aria-label="The drone turns over red roofs and a turquoise pool in the forest" width="900" height="1600" muted loop playsinline preload="none"></video></div>
+      <div class="pile" style="--r:0.5001"><img style="--r:1.5004" src="img/yoga.jpg" alt="A yoga class in front of three stone arches" width="1700" height="1133" loading="lazy"><img style="--r:1.5004" src="img/fruit.jpg" alt="A breakfast table covered with fruit" width="1700" height="1133" loading="lazy"><img style="--r:1.5004" src="img/umbrellas.jpg" alt="The hidden pool and its straw umbrellas" width="1700" height="1133" loading="lazy"></div>
+    </a>
+    <div class="words">
+      <p data-he="היער מסתיר אותו היטב. אז התחלתי מהאוויר. ואז ירדתי: אל האורחים, אל המטבח, אל השקט שליד הבריכה.">The forest hides it well. So I started from the air. Then I came down: to the guests, to the kitchen, to the quiet by the pool.</p>
+      <a class="more" href="forest.html" aria-label="The Secret Forest, the whole story"><span data-he="לכל הסיפור">See the whole story</span></a>
     </div>
   </section>
 
-  <section class="place vijitt" id="vijitt">
+  <section class="place sum flip vijitt" id="vijitt" data-part="vijitt">
     <div class="title">
-      <h2 lang="en" dir="ltr">The Vijitt Resort</h2>
+      <h2 lang="en" dir="ltr"><a href="vijitt.html">The Vijitt Resort</a></h2>
       <p class="where" data-he="ראוואי, פוקט">Rawai, Phuket</p>
     </div>
-    <div class="end first">
-      <div class="film full" style="--r:0.5625"><video data-src="film/vj-hammock.mp4" poster="film/vj-hammock.jpg" aria-label="One drone shot: through the trees, over a guest in a hammock, out to the open sea and the sun" width="900" height="1600" muted loop playsinline preload="none"></video></div>
-      <div class="say"><h3 data-he="מהערסל ועד הים, בשוט אחד.">From the hammock to the sea, in one shot.</h3><p data-he="קודם רוצים לשכב שם. ואז רואים איפה זה.">First you want to lie there. Then you see where you are.</p></div>
-    </div>
-    <div class="row">
+    <a class="taste" style="--sum:1.1254" href="vijitt.html" aria-label="The Vijitt Resort, the whole story">
+      <div class="film " style="--r:0.5625"><video data-src="film/vj-hammock.mp4" poster="film/vj-hammock.jpg" aria-label="One drone shot: through the trees, over a guest in a hammock, out to the open sea and the sun" width="900" height="1600" muted loop playsinline preload="none"></video></div>
       <div class="film " style="--r:0.5629"><video data-src="film/vj-red.mp4" poster="film/vj-red.jpg" aria-label="Flying low along the red umbrellas" width="600" height="1066" muted loop playsinline preload="none"></video></div>
-      <div class="film " style="--r:0.5629"><video data-src="film/vj-pool.mp4" poster="film/vj-pool.jpg" aria-label="The long pool from straight above, someone swimming" width="600" height="1066" muted loop playsinline preload="none"></video></div>
-      <div class="film " style="--r:0.5629"><video data-src="film/vj-shore.mp4" poster="film/vj-shore.jpg" aria-label="The villas and the beach from above" width="600" height="1066" muted loop playsinline preload="none"></video></div>
-      <div class="film " style="--r:0.5629"><video data-src="film/vj-dawn.mp4" poster="film/vj-dawn.jpg" aria-label="Sunrise over the roofs, the sea and the island" width="600" height="1066" muted loop playsinline preload="none"></video></div>
-    </div>
-    <div class="end flip">
-      <div class="film full" style="--r:0.5625"><video data-src="film/vj-two.mp4" poster="film/vj-two.jpg" aria-label="A couple walks along the beach toward the camera" width="900" height="1600" muted loop playsinline preload="none"></video></div>
-      <div class="say"><h3 data-he="ריזורט נשאר ריק עד שרואים בו את עצמך.">A resort is empty until you can see yourself in it.</h3><p data-he="לכן יש אנשים בסרטונים שלי. הם הולכים, נחים, צוחקים, ומי שצופה כבר שם.">So there are people in my films. They walk, they rest, they laugh, and whoever watches is already there.</p></div>
+    </a>
+    <div class="words">
+      <p data-he="מהערסל ועד הים, בשוט אחד. קודם רוצים לשכב שם. ואז רואים איפה זה.">From the hammock to the sea, in one shot. First you want to lie there. Then you see where you are.</p>
+      <a class="more" href="vijitt.html" aria-label="The Vijitt Resort, the whole story"><span data-he="לכל הסיפור">See the whole story</span></a>
     </div>
   </section>
 
-  <section class="get">
+  <section class="get" id="get" data-part="get">
     <h2 data-he="מה אתם מקבלים">What you get</h2>
     <dl>
       <div><dt data-he="מהקרקע ומהאוויר">From the ground and from the air</dt><dd data-he="מצלמה ורחפן באותו ביקור, כדי לספר את כל המקום ולא רק את החדרים.">Camera and drone in the same visit, so the whole place is told, not only its rooms.</dd></div>
@@ -121,14 +98,14 @@
     </dl>
   </section>
 
-  <section class="else">
+  <section class="else" data-part="else">
     <h2 data-he="מקומות אחרים, אור אחר">Other places, other light</h2>
     <div class="strip" tabindex="0">
       <button class="pic " style="--r:0.6667"><img src="img/e1.jpg" alt="A palm tree over an infinity pool" width="1000" height="1500" loading="lazy"></button><button class="pic " style="--r:0.7500"><img src="img/e2.jpg" alt="A lagoon between cliffs, with boats" width="1125" height="1500" loading="lazy"></button><button class="pic " style="--r:0.5627"><img src="img/e3.jpg" alt="A small island and its sandbar" width="844" height="1500" loading="lazy"></button><button class="pic " style="--r:0.7500"><img src="img/e4.jpg" alt="Beachfront villas from the air" width="1125" height="1500" loading="lazy"></button><button class="pic " style="--r:0.5627"><img src="img/e5.jpg" alt="A resort on a cliff above the sea" width="844" height="1500" loading="lazy"></button><button class="pic " style="--r:1.3333"><img src="img/e6.jpg" alt="A bay at sunset" width="1500" height="1125" loading="lazy"></button>
     </div>
   </section>
 
-  <section class="me">
+  <section class="me" id="me" data-part="me">
     <img src="img/me.jpg" alt="Ilan Magen under a paper lantern" width="1000" height="1500" loading="lazy">
     <div>
       <h2 data-he="אני אילן מגן.">I'm Ilan Magen.</h2>
@@ -137,10 +114,10 @@
     </div>
   </section>
 
-  <section class="talk" id="talk">
+  <section class="talk" id="talk" data-part="talk">
     <h2 data-he="איך קוראים למקום שלכם?">What is your place called?</h2>
     <p data-he="שלחו לי את השם, ומתי הייתם רוצים שאבוא. צילום בתשלום או שיתוף פעולה, נמצא מה שמתאים.">Send me its name and when you would like me there. A paid shoot or a stay in exchange, we will find what fits.</p>
-    <a class="go" href="https://wa.me/972586211141?text=Hi%20Ilan%2C%20I%20saw%20your%20work%20on%20magentravels.agency.%20Our%20place%20is%20called%20" target="_blank" rel="noopener"><span data-he="לכתוב לי בוואטסאפ">Write to me on WhatsApp</span></a>
+    <a class="go wa" href="https://wa.me/972586211141?text=Hi%20Ilan%2C%20I%20saw%20your%20work%20on%20magentravels.agency.%20Our%20place%20is%20called%20" target="_blank" rel="noopener"><span data-he="לכתוב לי בוואטסאפ">Write to me on WhatsApp</span></a>
     <p class="also"><a href="mailto:ilanm.travels@gmail.com" dir="ltr">ilanm.travels@gmail.com</a><a href="https://instagram.com/magen_travels" target="_blank" rel="noopener" dir="ltr">@magen_travels</a></p>
   </section>
 </main>
